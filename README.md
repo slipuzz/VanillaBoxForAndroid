@@ -1,7 +1,11 @@
-# NekoBox for Android
+# VanillaBox
+
+**VanillaBox** is a visual fork of [NekoBoxForAndroid](https://github.com/MatsuriDayo/NekoBoxForAndroid), restyled with a light milky-lavender palette inspired by Vanilla from Nekopara.
+
+This fork changes only branding, visual resources, themes, and icons. Networking, `libcore`, VPN logic, parsers, permissions, `applicationId`, package names, and sing-box behavior are intentionally unchanged.
 
 [![API](https://img.shields.io/badge/API-21%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=21)
-[![Releases](https://img.shields.io/github/v/release/MatsuriDayo/NekoBoxForAndroid)](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases)
+[![Upstream Releases](https://img.shields.io/github/v/release/MatsuriDayo/NekoBoxForAndroid)](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-orange.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 sing-box / universal proxy toolchain for Android.

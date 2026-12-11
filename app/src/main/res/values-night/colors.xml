@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="fab_color_progress">@color/material_light_white</color>
-    <color name="preference_simple_menu_background">#303030</color>
+    <color name="fab_color_progress">@color/vanilla_secondary</color>
+    <color name="preference_simple_menu_background">@color/vanilla_surface</color>
+
+    <!-- VanillaBox intentionally keeps the light palette in Night Mode. -->
+    <color name="vanilla_background">#FAF9FE</color>
+    <color name="vanilla_background_white">#FFFFFF</color>
+    <color name="vanilla_surface">#F1EFFB</color>
+    <color name="vanilla_surface_stroke">#E0DCF5</color>
+    <color name="vanilla_primary">#8B7CE8</color>
+    <color name="vanilla_primary_variant">#7666D9</color>
+    <color name="vanilla_secondary">#60A5FA</color>
+    <color name="vanilla_secondary_variant">#7DD3FC</color>
+    <color name="vanilla_text">#1E1B33</color>
+    <color name="vanilla_text_secondary">#686485</color>
+    <color name="vanilla_icon">#686485</color>
+    <color name="vanilla_on_primary">#FFFFFF</color>
+    <color name="vanilla_on_secondary">#1E1B33</color>
+    <color name="vanilla_ripple">#2D8B7CE8</color>
+    <color name="vanilla_surface_selected">#E9E6F8</color>
 </resources>

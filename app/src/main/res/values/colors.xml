@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- VanillaBox light lavender palette -->
+    <color name="vanilla_background">#FAF9FE</color>
+    <color name="vanilla_background_white">#FFFFFF</color>
+    <color name="vanilla_surface">#F1EFFB</color>
+    <color name="vanilla_surface_stroke">#E0DCF5</color>
+    <color name="vanilla_primary">#8B7CE8</color>
+    <color name="vanilla_primary_variant">#7666D9</color>
+    <color name="vanilla_secondary">#60A5FA</color>
+    <color name="vanilla_secondary_variant">#7DD3FC</color>
+    <color name="vanilla_text">#1E1B33</color>
+    <color name="vanilla_text_secondary">#686485</color>
+    <color name="vanilla_icon">#686485</color>
+    <color name="vanilla_on_primary">#FFFFFF</color>
+    <color name="vanilla_on_secondary">#1E1B33</color>
+    <color name="vanilla_ripple">#2D8B7CE8</color>
+    <color name="vanilla_surface_selected">#E9E6F8</color>
+
     <integer-array name="material_colors">
         <item>@color/material_red_500</item>
         <item>@color/color_pink_ssr</item>
@@ -281,13 +298,13 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <color name="fab_color_progress">@color/material_light_black</color>
+    <color name="fab_color_progress">@color/vanilla_secondary</color>
 
-    <color name="color_pink_ssr">#fb7299</color>
+    <color name="color_pink_ssr">@color/vanilla_primary</color>
 
     <color name="color_ng_black_accent">#9E9E9E</color>
     <color name="color_ng_black_primary">#2B2B2B</color>
 
-    <color name="preference_simple_menu_background">#FAFAFA</color>
+    <color name="preference_simple_menu_background">@color/vanilla_surface</color>
 
 </resources>

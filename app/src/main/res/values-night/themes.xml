@@ -1,0 +1,23 @@
+<resources>
+    <!-- VanillaBox keeps its light lavender scheme available in Night Mode. -->
+    <style name="ThemeOverlay.VanillaBox.Light" parent="ThemeOverlay.MaterialComponents.Light">
+        <item name="android:colorBackground">@color/vanilla_background</item>
+        <item name="android:windowBackground">@color/vanilla_background</item>
+        <item name="colorSurface">@color/vanilla_surface</item>
+        <item name="colorSurfaceVariant">@color/vanilla_surface_stroke</item>
+        <item name="cardBackgroundColor">@color/vanilla_surface</item>
+        <item name="colorPrimary">@color/vanilla_primary</item>
+        <item name="colorPrimaryDark">@color/vanilla_primary_variant</item>
+        <item name="colorPrimaryVariant">@color/vanilla_primary_variant</item>
+        <item name="colorSecondary">@color/vanilla_secondary</item>
+        <item name="colorSecondaryVariant">@color/vanilla_secondary_variant</item>
+        <item name="colorAccent">@color/vanilla_primary</item>
+        <item name="colorOnPrimary">@color/vanilla_on_primary</item>
+        <item name="colorOnSecondary">@color/vanilla_on_secondary</item>
+        <item name="colorOnSurface">@color/vanilla_text</item>
+        <item name="colorOnSurfaceVariant">@color/vanilla_text_secondary</item>
+        <item name="colorOnBackground">@color/vanilla_text</item>
+        <item name="android:textColorPrimary">@color/vanilla_text</item>
+        <item name="android:textColorSecondary">@color/vanilla_text_secondary</item>
+    </style>
+</resources>
