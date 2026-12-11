@@ -1,24 +1,65 @@
 <resources>
-    <!-- Base application theme. -->
+    <!-- Base application theme: VanillaBox light lavender. -->
     <style name="Theme.SagerNet" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="actionBarStyle">@style/Widget.MaterialComponents.ActionBar.Solid</item>
         <item name="actionModeCloseDrawable">@drawable/ic_navigation_close</item>
-        <item name="colorButtonNormal">?colorAccent</item>
-        <item name="android:navigationBarColor">?colorPrimaryDark</item>
-        <item name="colorPrimary">@color/material_pink_500</item>
-        <item name="colorPrimaryDark">@color/material_pink_700</item>
-        <item name="colorAccent">@color/material_pink_accent_200</item>
 
-        <item name="colorMaterial100">@color/material_pink_100</item>
-        <item name="colorMaterial300">@color/material_pink_300</item>
+        <!-- Backgrounds, surfaces, and cards -->
+        <item name="android:windowBackground">@color/vanilla_background</item>
+        <item name="android:colorBackground">@color/vanilla_background</item>
+        <item name="colorSurface">@color/vanilla_surface</item>
+        <item name="colorSurfaceVariant">@color/vanilla_surface_stroke</item>
+        <item name="colorBackgroundFloating">@color/vanilla_background_white</item>
+        <item name="colorSurfaceInverse">@color/vanilla_text</item>
+        <item name="colorOnSurfaceInverse">@color/vanilla_background_white</item>
+        <item name="cardBackgroundColor">@color/vanilla_surface</item>
+        <item name="materialCardViewStyle">@style/Widget.VanillaBox.CardView</item>
+        <item name="navigationViewStyle">@style/Widget.VanillaBox.NavigationView</item>
 
-        <item name="accentOrTextSecondary">?colorAccent</item>
-        <item name="accentOrTextPrimary">?colorAccent</item>
-        <item name="primaryOrTextSecondary">?colorPrimary</item>
-        <item name="primaryOrTextPrimary">?colorPrimary</item>
+        <!-- Vanilla lavender + ice blue accents -->
+        <item name="colorPrimary">@color/vanilla_primary</item>
+        <item name="colorPrimaryDark">@color/vanilla_primary_variant</item>
+        <item name="colorPrimaryVariant">@color/vanilla_primary_variant</item>
+        <item name="colorAccent">@color/vanilla_primary</item>
+        <item name="colorSecondary">@color/vanilla_secondary</item>
+        <item name="colorSecondaryVariant">@color/vanilla_secondary_variant</item>
+        <item name="colorOnPrimary">@color/vanilla_on_primary</item>
+        <item name="colorOnPrimarySurface">@color/vanilla_on_primary</item>
+        <item name="colorPrimarySurface">@color/vanilla_primary</item>
+        <item name="colorOnSecondary">@color/vanilla_on_secondary</item>
+        <item name="colorOnBackground">@color/vanilla_text</item>
+        <item name="colorOnSurface">@color/vanilla_text</item>
+        <item name="colorOnSurfaceVariant">@color/vanilla_text_secondary</item>
+        <item name="colorOutline">@color/vanilla_surface_stroke</item>
+        <item name="colorOutlineVariant">@color/vanilla_surface_stroke</item>
 
-        <item name="fabColorBackground">?colorPrimary</item>
-        <item name="selectedColorPrimary">?colorPrimary</item>
+        <!-- Text and controls -->
+        <item name="android:textColorPrimary">@color/vanilla_text</item>
+        <item name="android:textColorSecondary">@color/vanilla_text_secondary</item>
+        <item name="android:textColorHint">@color/vanilla_text_secondary</item>
+        <item name="android:textColorTertiary">@color/vanilla_text_secondary</item>
+        <item name="android:textColorPrimaryInverse">@color/vanilla_background_white</item>
+        <item name="android:textColorSecondaryInverse">@color/vanilla_surface</item>
+        <item name="colorControlNormal">@color/vanilla_icon</item>
+        <item name="colorControlActivated">@color/vanilla_primary</item>
+        <item name="colorControlHighlight">@color/vanilla_ripple</item>
+        <item name="colorSwitchThumbNormal">@color/vanilla_background_white</item>
+        <item name="colorButtonNormal">@color/vanilla_surface</item>
+
+        <item name="android:navigationBarColor">@color/vanilla_background</item>
+        <item name="android:statusBarColor">@color/vanilla_primary_variant</item>
+
+        <item name="colorMaterial100">@color/vanilla_secondary_variant</item>
+        <item name="colorMaterial300">@color/vanilla_secondary</item>
+
+        <item name="accentOrTextSecondary">@color/vanilla_primary</item>
+        <item name="accentOrTextPrimary">@color/vanilla_primary</item>
+        <item name="primaryOrTextSecondary">@color/vanilla_text_secondary</item>
+        <item name="primaryOrTextPrimary">@color/vanilla_primary</item>
+
+        <item name="fabColorBackground">@color/vanilla_primary</item>
+        <item name="selectedColorPrimary">@color/vanilla_primary</item>
+        <item name="itemShapeFillColor">@color/vanilla_surface_selected</item>
         <item name="actionBarTheme">@style/ThemeOverlay.AppCompat.Dark.ActionBar</item>
         <item name="tabTextColor">#99FFFFFF</item>
         <item name="tabSelectedTextColor">@color/white</item>
@@ -51,22 +92,43 @@
     <style name="Theme.SagerNet.Dialog" parent="Theme.MaterialComponents.DayNight.Dialog.Alert">
         <item name="actionBarStyle">@style/Widget.MaterialComponents.ActionBar.Solid</item>
         <item name="actionModeCloseDrawable">@drawable/ic_navigation_close</item>
-        <item name="colorButtonNormal">?colorAccent</item>
-        <item name="android:navigationBarColor">?colorPrimaryDark</item>
-        <item name="colorPrimary">@color/material_pink_500</item>
-        <item name="colorPrimaryDark">@color/material_pink_700</item>
-        <item name="colorAccent">@color/material_pink_accent_200</item>
+        <item name="colorButtonNormal">@color/vanilla_surface</item>
+        <item name="android:navigationBarColor">@color/vanilla_background</item>
+        <item name="android:statusBarColor">@color/vanilla_primary_variant</item>
+        <item name="android:windowBackground">@color/vanilla_background</item>
+        <item name="android:colorBackground">@color/vanilla_background</item>
+        <item name="colorSurface">@color/vanilla_surface</item>
+        <item name="colorSurfaceVariant">@color/vanilla_surface_stroke</item>
+        <item name="colorPrimary">@color/vanilla_primary</item>
+        <item name="colorPrimaryDark">@color/vanilla_primary_variant</item>
+        <item name="colorPrimaryVariant">@color/vanilla_primary_variant</item>
+        <item name="colorAccent">@color/vanilla_primary</item>
+        <item name="colorSecondary">@color/vanilla_secondary</item>
+        <item name="colorSecondaryVariant">@color/vanilla_secondary_variant</item>
+        <item name="colorOnPrimary">@color/vanilla_on_primary</item>
+        <item name="colorOnSecondary">@color/vanilla_on_secondary</item>
+        <item name="colorOnBackground">@color/vanilla_text</item>
+        <item name="colorOnSurface">@color/vanilla_text</item>
+        <item name="colorOnSurfaceVariant">@color/vanilla_text_secondary</item>
+        <item name="android:textColorPrimary">@color/vanilla_text</item>
+        <item name="android:textColorSecondary">@color/vanilla_text_secondary</item>
+        <item name="colorControlNormal">@color/vanilla_icon</item>
+        <item name="colorControlActivated">@color/vanilla_primary</item>
+        <item name="colorControlHighlight">@color/vanilla_ripple</item>
+        <item name="cardBackgroundColor">@color/vanilla_surface</item>
+        <item name="materialCardViewStyle">@style/Widget.VanillaBox.CardView</item>
 
-        <item name="colorMaterial100">@color/material_pink_100</item>
-        <item name="colorMaterial300">@color/material_pink_300</item>
+        <item name="colorMaterial100">@color/vanilla_secondary_variant</item>
+        <item name="colorMaterial300">@color/vanilla_secondary</item>
 
-        <item name="accentOrTextSecondary">?colorAccent</item>
-        <item name="accentOrTextPrimary">?colorAccent</item>
-        <item name="primaryOrTextSecondary">?colorPrimary</item>
-        <item name="primaryOrTextPrimary">?colorPrimary</item>
+        <item name="accentOrTextSecondary">@color/vanilla_primary</item>
+        <item name="accentOrTextPrimary">@color/vanilla_primary</item>
+        <item name="primaryOrTextSecondary">@color/vanilla_text_secondary</item>
+        <item name="primaryOrTextPrimary">@color/vanilla_primary</item>
 
-        <item name="fabColorBackground">?colorPrimary</item>
-        <item name="selectedColorPrimary">?colorPrimary</item>
+        <item name="fabColorBackground">@color/vanilla_primary</item>
+        <item name="selectedColorPrimary">@color/vanilla_primary</item>
+        <item name="itemShapeFillColor">@color/vanilla_surface_selected</item>
         <item name="actionBarTheme">@style/ThemeOverlay.AppCompat.Dark.ActionBar</item>
         <item name="tabTextColor">#99FFFFFF</item>
         <item name="tabSelectedTextColor">@color/white</item>
@@ -133,11 +195,15 @@
     </style>
 
     <style name="Theme.SagerNet.Pink_SSR">
-        <item name="colorPrimary">@color/color_pink_ssr</item>
-        <item name="colorPrimaryDark">@color/color_pink_ssr</item>
-        <item name="colorAccent">@color/material_pink_accent_200</item>
-        <item name="colorMaterial100">@color/material_pink_accent_100</item>
-        <item name="colorMaterial300">@color/color_pink_ssr</item>
+        <item name="colorPrimary">@color/vanilla_primary</item>
+        <item name="colorPrimaryDark">@color/vanilla_primary_variant</item>
+        <item name="colorPrimaryVariant">@color/vanilla_primary_variant</item>
+        <item name="colorAccent">@color/vanilla_primary</item>
+        <item name="colorSecondary">@color/vanilla_secondary</item>
+        <item name="colorSecondaryVariant">@color/vanilla_secondary_variant</item>
+        <item name="colorMaterial100">@color/vanilla_secondary_variant</item>
+        <item name="colorMaterial300">@color/vanilla_secondary</item>
+        <item name="android:statusBarColor">@color/vanilla_primary_variant</item>
     </style>
 
     <style name="Theme.SagerNet.Amber">
@@ -414,11 +480,14 @@
     </style>
 
     <style name="Theme.SagerNet.Dialog.Pink_SSR">
-        <item name="colorPrimary">@color/color_pink_ssr</item>
-        <item name="colorPrimaryDark">@color/color_pink_ssr</item>
-        <item name="colorAccent">@color/material_pink_accent_200</item>
-        <item name="colorMaterial100">@color/material_pink_accent_100</item>
-        <item name="colorMaterial300">@color/color_pink_ssr</item>
+        <item name="colorPrimary">@color/vanilla_primary</item>
+        <item name="colorPrimaryDark">@color/vanilla_primary_variant</item>
+        <item name="colorPrimaryVariant">@color/vanilla_primary_variant</item>
+        <item name="colorAccent">@color/vanilla_primary</item>
+        <item name="colorSecondary">@color/vanilla_secondary</item>
+        <item name="colorSecondaryVariant">@color/vanilla_secondary_variant</item>
+        <item name="colorMaterial100">@color/vanilla_secondary_variant</item>
+        <item name="colorMaterial300">@color/vanilla_secondary</item>
     </style>
 
     <style name="Theme.SagerNet.Dialog.Teal">
@@ -470,6 +539,23 @@
         <item name="accentOrTextPrimary">?android:textColorPrimary</item>
         <item name="primaryOrTextSecondary">?android:textColorSecondary</item>
         <item name="primaryOrTextPrimary">?android:textColorPrimary</item>
+    </style>
+
+    <style name="Widget.VanillaBox.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/vanilla_surface</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/vanilla_surface_stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.VanillaBox.NavigationView" parent="Widget.Design.NavigationView">
+        <item name="android:background">@color/vanilla_surface</item>
+        <item name="android:colorBackground">@color/vanilla_surface</item>
+        <item name="itemBackground">@android:color/transparent</item>
+        <item name="itemIconTint">@color/navigation_icon</item>
+        <item name="itemTextColor">@color/navigation_icon</item>
+        <item name="itemShapeFillColor">@color/vanilla_surface_selected</item>
+        <item name="itemShapeAppearance">@style/ShapeAppearance.MaterialComponents.MediumComponent</item>
     </style>
 
     <style name="Theme.Start" parent="Theme.MaterialComponents.DayNight">

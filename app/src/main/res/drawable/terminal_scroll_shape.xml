@@ -8,9 +8,9 @@
     <!--
         <gradient
         android:angle="45"
-        android:centerColor="#66ff5c33"
-        android:endColor="#66FF3401"
-        android:startColor="#66FF3401" />
+        android:centerColor="@color/vanilla_secondary_variant"
+        android:endColor="@color/vanilla_primary"
+        android:startColor="@color/vanilla_primary" />
     
     <corners android:radius="8dp" />
 
